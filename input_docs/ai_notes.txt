@@ -1,0 +1,7 @@
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data instead of being explicitly programmed. A model is trained on examples and then makes predictions on new, unseen data. Common types include supervised learning, unsupervised learning and reinforcement learning.
+
+Neural networks are made of layers of connected units called neurons. Deep learning uses many layers to learn complex features such as shapes in images or meaning in text. Training adjusts the weights of the network using an algorithm called backpropagation, so the network learns from its mistakes.
+
+Large language models are trained on huge text collections and can generate human-like answers. However, they may hallucinate facts, which is why techniques such as retrieval augmented generation are used to ground answers in trusted documents.
+
+Embeddings convert words and sentences into dense vectors of numbers. Sentences with similar meaning end up close to each other in vector space, which makes semantic search possible.

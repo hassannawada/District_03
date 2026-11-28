@@ -1,0 +1,443 @@
+Chunk report - 2026-11-25 11:25
+======================================================================
+PDF + Recursive splitter
+Total chunks: 43
+Min: 148  Max: 494  Average: 424.0
+
+Chunk 1 (length 461):
+Long Technical Report
+Section 1: Artificial Intelligence
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data
+instead of being explicitly programmed. A model is trained on examples and then makes predictions
+on new, unseen data. Common types include supervised learning, unsupervised learning and
+reinforcement learning.
+[[Neural networks are made of layers of connected units called neurons. Deep learning uses many]]
+
+Chunk 2 (length 484):
+Neural networks are made of layers of connected units called neurons. Deep learning uses many
+layers to learn complex features such as shapes in images or meaning in text. Training adjusts the
+weights of the network using an algorithm called backpropagation, so the network learns from its
+mistakes.
+Large language models are trained on huge text collections and can generate human-like answers.
+[[However, they may hallucinate facts, which is why techniques such as retrieval augmented]]
+
+Chunk 3 (length 460):
+However, they may hallucinate facts, which is why techniques such as retrieval augmented
+generation are used to ground answers in trusted documents.
+Embeddings convert words and sentences into dense vectors of numbers. Sentences with similar
+meaning end up close to each other in vector space, which makes semantic search possible.
+Section 1: Python Programming
+[[Python lists are mutable ordered collections, while tuples are immutable. Use a list when the data]]
+======================================================================
+PDF + Character splitter
+Total chunks: 6
+Min: 1793  Max: 2984  Average: 2687.7
+
+Chunk 1 (length 2706):
+Long Technical Report
+Section 1: Artificial Intelligence
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data
+instead of being explicitly programmed. A model is trained on examples and then makes predictions
+on new, unseen data. Common types include supervised learning, unsupervised learning and
+reinforcement learning.
+Neural networks are made of layers of connected units called neurons. Deep learning uses many
+layers to learn complex features such as shapes in images or meaning in text. Training adjusts the
+weights of the network using an algorithm called backpropagation, so the network learns from its
+mistakes.
+Large language models are trained on huge text collections and can generate human-like answers.
+However, they may hallucinate facts, which is why techniques such as retrieval augmented
+generation are used to ground answers in trusted documents.
+Embeddings convert words and sentences into dense vectors of numbers. Sentences with similar
+meaning end up close to each other in vector space, which makes semantic search possible.
+Section 1: Python Programming
+Python lists are mutable ordered collections, while tuples are immutable. Use a list when the data
+will change and a tuple when it should stay fixed. Both support indexing and slicing, and the main
+difference between a list and a tuple is mutability.
+A dictionary in Python stores key-value pairs and offers fast lookups by key. Keys must be
+hashable, such as strings, numbers or tuples. Dictionaries keep insertion order in modern Python
+versions.
+Virtual environments isolate project dependencies. Create one with python -m venv and install
+packages with pip so that different projects do not conflict with each other.
+Functions are defined with the def keyword. Decorators wrap a function to extend its behaviour, and
+generators use yield to produce values lazily, which saves memory when working with large data.
+Section 1: Climate and Energy
+Solar panels convert sunlight into electricity using photovoltaic cells. Because they produce power
+without burning fuel, they reduce greenhouse gas emissions compared with coal or gas power
+plants.
+Wind turbines turn kinetic energy from moving air into electrical power. Wind farms are often built
+offshore, where winds are stronger and more consistent than on land.
+Carbon dioxide released by burning fossil fuels traps heat in the atmosphere and drives global
+warming. Reducing emissions requires cleaner energy, efficient transport and the protection of
+forests.
+Electric vehicles produce no tailpipe emissions, and their total carbon footprint keeps falling as
+electricity grids add more renewable energy such as solar and wind.
+
+Chunk 2 (length 2917):
+Section 2: Artificial Intelligence
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data
+instead of being explicitly programmed. A model is trained on examples and then makes predictions
+on new, unseen data. Common types include supervised learning, unsupervised learning and
+reinforcement learning.
+Neural networks are made of layers of connected units called neurons. Deep learning uses many
+layers to learn complex features such as shapes in images or meaning in text. Training adjusts the
+weights of the network using an algorithm called backpropagation, so the network learns from its
+mistakes.
+Large language models are trained on huge text collections and can generate human-like answers.
+However, they may hallucinate facts, which is why techniques such as retrieval augmented
+generation are used to ground answers in trusted documents.
+Embeddings convert words and sentences into dense vectors of numbers. Sentences with similar
+meaning end up close to each other in vector space, which makes semantic search possible.
+Section 2: Python Programming
+Python lists are mutable ordered collections, while tuples are immutable. Use a list when the data
+will change and a tuple when it should stay fixed. Both support indexing and slicing, and the main
+difference between a list and a tuple is mutability.
+A dictionary in Python stores key-value pairs and offers fast lookups by key. Keys must be
+hashable, such as strings, numbers or tuples. Dictionaries keep insertion order in modern Python
+versions.
+Virtual environments isolate project dependencies. Create one with python -m venv and install
+packages with pip so that different projects do not conflict with each other.
+Functions are defined with the def keyword. Decorators wrap a function to extend its behaviour, and
+generators use yield to produce values lazily, which saves memory when working with large data.
+Section 2: Climate and Energy
+Solar panels convert sunlight into electricity using photovoltaic cells. Because they produce power
+without burning fuel, they reduce greenhouse gas emissions compared with coal or gas power
+plants.
+Wind turbines turn kinetic energy from moving air into electrical power. Wind farms are often built
+offshore, where winds are stronger and more consistent than on land.
+Carbon dioxide released by burning fossil fuels traps heat in the atmosphere and drives global
+warming. Reducing emissions requires cleaner energy, efficient transport and the protection of
+forests.
+Electric vehicles produce no tailpipe emissions, and their total carbon footprint keeps falling as
+electricity grids add more renewable energy such as solar and wind.
+Section 3: Artificial Intelligence
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data
+instead of being explicitly programmed. A model is trained on examples and then makes predictions
+
+Chunk 3 (length 2797):
+on new, unseen data. Common types include supervised learning, unsupervised learning and
+reinforcement learning.
+Neural networks are made of layers of connected units called neurons. Deep learning uses many
+layers to learn complex features such as shapes in images or meaning in text. Training adjusts the
+weights of the network using an algorithm called backpropagation, so the network learns from its
+mistakes.
+Large language models are trained on huge text collections and can generate human-like answers.
+However, they may hallucinate facts, which is why techniques such as retrieval augmented
+generation are used to ground answers in trusted documents.
+Embeddings convert words and sentences into dense vectors of numbers. Sentences with similar
+meaning end up close to each other in vector space, which makes semantic search possible.
+Section 3: Python Programming
+Python lists are mutable ordered collections, while tuples are immutable. Use a list when the data
+will change and a tuple when it should stay fixed. Both support indexing and slicing, and the main
+difference between a list and a tuple is mutability.
+A dictionary in Python stores key-value pairs and offers fast lookups by key. Keys must be
+hashable, such as strings, numbers or tuples. Dictionaries keep insertion order in modern Python
+versions.
+Virtual environments isolate project dependencies. Create one with python -m venv and install
+packages with pip so that different projects do not conflict with each other.
+Functions are defined with the def keyword. Decorators wrap a function to extend its behaviour, and
+generators use yield to produce values lazily, which saves memory when working with large data.
+Section 3: Climate and Energy
+Solar panels convert sunlight into electricity using photovoltaic cells. Because they produce power
+without burning fuel, they reduce greenhouse gas emissions compared with coal or gas power
+plants.
+Wind turbines turn kinetic energy from moving air into electrical power. Wind farms are often built
+offshore, where winds are stronger and more consistent than on land.
+Carbon dioxide released by burning fossil fuels traps heat in the atmosphere and drives global
+warming. Reducing emissions requires cleaner energy, efficient transport and the protection of
+forests.
+Electric vehicles produce no tailpipe emissions, and their total carbon footprint keeps falling as
+electricity grids add more renewable energy such as solar and wind.
+Section 4: Artificial Intelligence
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data
+instead of being explicitly programmed. A model is trained on examples and then makes predictions
+on new, unseen data. Common types include supervised learning, unsupervised learning and
+reinforcement learning.
+======================================================================
+PDF + Token splitter
+Total chunks: 11
+Min: 733  Max: 2526  Average: 1709.2
+
+Chunk 1 (length 2512):
+Long Technical Report
+Section 1: Artificial Intelligence
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data
+instead of being explicitly programmed. A model is trained on examples and then makes predictions
+on new, unseen data. Common types include supervised learning, unsupervised learning and
+reinforcement learning.
+Neural networks are made of layers of connected units called neurons. Deep learning uses many
+layers to learn complex features such as shapes in images or meaning in text. Training adjusts the
+weights of the network using an algorithm called backpropagation, so the network learns from its
+mistakes.
+Large language models are trained on huge text collections and can generate human-like answers.
+However, they may hallucinate facts, which is why techniques such as retrieval augmented
+generation are used to ground answers in trusted documents.
+Embeddings convert words and sentences into dense vectors of numbers. Sentences with similar
+meaning end up close to each other in vector space, which makes semantic search possible.
+Section 1: Python Programming
+Python lists are mutable ordered collections, while tuples are immutable. Use a list when the data
+will change and a tuple when it should stay fixed. Both support indexing and slicing, and the main
+difference between a list and a tuple is mutability.
+A dictionary in Python stores key-value pairs and offers fast lookups by key. Keys must be
+hashable, such as strings, numbers or tuples. Dictionaries keep insertion order in modern Python
+versions.
+Virtual environments isolate project dependencies. Create one with python -m venv and install
+packages with pip so that different projects do not conflict with each other.
+Functions are defined with the def keyword. Decorators wrap a function to extend its behaviour, and
+generators use yield to produce values lazily, which saves memory when working with large data.
+Section 1: Climate and Energy
+Solar panels convert sunlight into electricity using photovoltaic cells. Because they produce power
+without burning fuel, they reduce greenhouse gas emissions compared with coal or gas power
+plants.
+Wind turbines turn kinetic energy from moving air into electrical power. Wind farms are often built
+offshore, where winds are stronger and more consistent than on land.
+Carbon dioxide released by burning fossil fuels traps heat in the atmosphere and drives global
+warming. Reducing emissions requires cleaner energy, efficient transport and
+
+Chunk 2 (length 733):
+Solar panels convert sunlight into electricity using photovoltaic cells. Because they produce power
+without burning fuel, they reduce greenhouse gas emissions compared with coal or gas power
+plants.
+Wind turbines turn kinetic energy from moving air into electrical power. Wind farms are often built
+offshore, where winds are stronger and more consistent than on land.
+Carbon dioxide released by burning fossil fuels traps heat in the atmosphere and drives global
+warming. Reducing emissions requires cleaner energy, efficient transport and the protection of
+forests.
+Electric vehicles produce no tailpipe emissions, and their total carbon footprint keeps falling as
+electricity grids add more renewable energy such as solar and wind.
+
+Chunk 3 (length 2509):
+Section 2: Artificial Intelligence
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data
+instead of being explicitly programmed. A model is trained on examples and then makes predictions
+on new, unseen data. Common types include supervised learning, unsupervised learning and
+reinforcement learning.
+Neural networks are made of layers of connected units called neurons. Deep learning uses many
+layers to learn complex features such as shapes in images or meaning in text. Training adjusts the
+weights of the network using an algorithm called backpropagation, so the network learns from its
+mistakes.
+Large language models are trained on huge text collections and can generate human-like answers.
+However, they may hallucinate facts, which is why techniques such as retrieval augmented
+generation are used to ground answers in trusted documents.
+Embeddings convert words and sentences into dense vectors of numbers. Sentences with similar
+meaning end up close to each other in vector space, which makes semantic search possible.
+Section 2: Python Programming
+Python lists are mutable ordered collections, while tuples are immutable. Use a list when the data
+will change and a tuple when it should stay fixed. Both support indexing and slicing, and the main
+difference between a list and a tuple is mutability.
+A dictionary in Python stores key-value pairs and offers fast lookups by key. Keys must be
+hashable, such as strings, numbers or tuples. Dictionaries keep insertion order in modern Python
+versions.
+Virtual environments isolate project dependencies. Create one with python -m venv and install
+packages with pip so that different projects do not conflict with each other.
+Functions are defined with the def keyword. Decorators wrap a function to extend its behaviour, and
+generators use yield to produce values lazily, which saves memory when working with large data.
+Section 2: Climate and Energy
+Solar panels convert sunlight into electricity using photovoltaic cells. Because they produce power
+without burning fuel, they reduce greenhouse gas emissions compared with coal or gas power
+plants.
+Wind turbines turn kinetic energy from moving air into electrical power. Wind farms are often built
+offshore, where winds are stronger and more consistent than on land.
+Carbon dioxide released by burning fossil fuels traps heat in the atmosphere and drives global
+warming. Reducing emissions requires cleaner energy, efficient transport and the protection of
+
+======================================================================
+Markdown + Recursive splitter
+Total chunks: 6
+Min: 406  Max: 447  Average: 426.2
+
+Chunk 1 (length 447):
+# RAG Notes
+
+Retrieval augmented generation grounds language model answers in your own documents.
+
+## Loading
+
+Document loaders read files such as PDF, TXT and CSV into Document objects. Each Document has page_content and metadata.
+
+## Splitting
+
+Text splitters cut long documents into chunks. The chunk size and chunk overlap decide retrieval quality. A small overlap keeps sentences that sit on a boundary from losing their context.
+
+[[### Overlap]]
+
+Chunk 2 (length 418):
+### Overlap
+
+Overlap repeats the end of one chunk at the start of the next chunk, so no idea is cut in half.
+
+## Embedding
+
+Embeddings turn chunks into vectors. Similar meanings give nearby vectors.
+
+## Retrieval
+
+A retriever finds the chunks closest to the question. MMR adds diversity to the results.
+
+## Generation
+
+The language model reads the retrieved chunks and writes the final answer with sources.
+# RAG Notes
+
+Chunk 3 (length 434):
+Retrieval augmented generation grounds language model answers in your own documents.
+
+## Loading
+
+Document loaders read files such as PDF, TXT and CSV into Document objects. Each Document has page_content and metadata.
+
+## Splitting
+
+Text splitters cut long documents into chunks. The chunk size and chunk overlap decide retrieval quality. A small overlap keeps sentences that sit on a boundary from losing their context.
+
+[[### Overlap]]
+======================================================================
+Markdown + Character splitter
+Total chunks: 7
+Min: 333  Max: 447  Average: 406.4
+
+Chunk 1 (length 447):
+# RAG Notes
+
+Retrieval augmented generation grounds language model answers in your own documents.
+
+## Loading
+
+Document loaders read files such as PDF, TXT and CSV into Document objects. Each Document has page_content and metadata.
+
+## Splitting
+
+Text splitters cut long documents into chunks. The chunk size and chunk overlap decide retrieval quality. A small overlap keeps sentences that sit on a boundary from losing their context.
+
+[[### Overlap]]
+
+Chunk 2 (length 418):
+### Overlap
+
+Overlap repeats the end of one chunk at the start of the next chunk, so no idea is cut in half.
+
+## Embedding
+
+Embeddings turn chunks into vectors. Similar meanings give nearby vectors.
+
+## Retrieval
+
+A retriever finds the chunks closest to the question. MMR adds diversity to the results.
+
+## Generation
+
+[[The language model reads the retrieved chunks and writes the final answer with sources.
+# RAG Notes]]
+
+Chunk 3 (length 333):
+The language model reads the retrieved chunks and writes the final answer with sources.
+# RAG Notes
+
+Retrieval augmented generation grounds language model answers in your own documents.
+
+## Loading
+
+Document loaders read files such as PDF, TXT and CSV into Document objects. Each Document has page_content and metadata.
+
+[[## Splitting]]
+======================================================================
+Markdown + Token splitter
+Total chunks: 2
+Min: 792  Max: 2187  Average: 1489.5
+
+Chunk 1 (length 2187):
+# RAG Notes
+
+Retrieval augmented generation grounds language model answers in your own documents.
+
+## Loading
+
+Document loaders read files such as PDF, TXT and CSV into Document objects. Each Document has page_content and metadata.
+
+## Splitting
+
+Text splitters cut long documents into chunks. The chunk size and chunk overlap decide retrieval quality. A small overlap keeps sentences that sit on a boundary from losing their context.
+
+### Overlap
+
+Overlap repeats the end of one chunk at the start of the next chunk, so no idea is cut in half.
+
+## Embedding
+
+Embeddings turn chunks into vectors. Similar meanings give nearby vectors.
+
+## Retrieval
+
+A retriever finds the chunks closest to the question. MMR adds diversity to the results.
+
+## Generation
+
+The language model reads the retrieved chunks and writes the final answer with sources.
+# RAG Notes
+
+Retrieval augmented generation grounds language model answers in your own documents.
+
+## Loading
+
+Document loaders read files such as PDF, TXT and CSV into Document objects. Each Document has page_content and metadata.
+
+## Splitting
+
+Text splitters cut long documents into chunks. The chunk size and chunk overlap decide retrieval quality. A small overlap keeps sentences that sit on a boundary from losing their context.
+
+### Overlap
+
+Overlap repeats the end of one chunk at the start of the next chunk, so no idea is cut in half.
+
+## Embedding
+
+Embeddings turn chunks into vectors. Similar meanings give nearby vectors.
+
+## Retrieval
+
+A retriever finds the chunks closest to the question. MMR adds diversity to the results.
+
+## Generation
+
+The language model reads the retrieved chunks and writes the final answer with sources.
+# RAG Notes
+
+Retrieval augmented generation grounds language model answers in your own documents.
+
+## Loading
+
+Document loaders read files such as PDF, TXT and CSV into Document objects. Each Document has page_content and metadata.
+
+## Splitting
+
+Text splitters cut long documents into chunks. The chunk size and chunk overlap decide retrieval quality. A small overlap keeps sentences that sit on a boundary from losing their context.
+
+### Overlap
+
+Overlap repeats the end of one chunk at the start of
+
+Chunk 2 (length 792):
+ language model answers in your own documents.
+
+## Loading
+
+Document loaders read files such as PDF, TXT and CSV into Document objects. Each Document has page_content and metadata.
+
+## Splitting
+
+Text splitters cut long documents into chunks. The chunk size and chunk overlap decide retrieval quality. A small overlap keeps sentences that sit on a boundary from losing their context.
+
+### Overlap
+
+Overlap repeats the end of one chunk at the start of the next chunk, so no idea is cut in half.
+
+## Embedding
+
+Embeddings turn chunks into vectors. Similar meanings give nearby vectors.
+
+## Retrieval
+
+A retriever finds the chunks closest to the question. MMR adds diversity to the results.
+
+## Generation
+
+The language model reads the retrieved chunks and writes the final answer with sources.

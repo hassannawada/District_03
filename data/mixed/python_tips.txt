@@ -1,0 +1,7 @@
+Python lists are mutable ordered collections, while tuples are immutable. Use a list when the data will change and a tuple when it should stay fixed. Both support indexing and slicing, and the main difference between a list and a tuple is mutability.
+
+A dictionary in Python stores key-value pairs and offers fast lookups by key. Keys must be hashable, such as strings, numbers or tuples. Dictionaries keep insertion order in modern Python versions.
+
+Virtual environments isolate project dependencies. Create one with python -m venv and install packages with pip so that different projects do not conflict with each other.
+
+Functions are defined with the def keyword. Decorators wrap a function to extend its behaviour, and generators use yield to produce values lazily, which saves memory when working with large data.

@@ -1,0 +1,14 @@
+2026-11-28 09:52:35,490 | INFO | Indexed 3 PDFs into 14 chunks
+2026-11-28 09:53:17,014 | INFO | USER: teching job
+2026-11-28 09:54:05,578 | INFO | ANSWER: I don't know based on the provided documents.
+2026-11-28 09:54:05,579 | INFO | SOURCE: ai_basics.pdf p.1
+2026-11-28 09:54:05,579 | INFO | SOURCE: ai_basics.pdf p.1
+2026-11-28 09:54:05,579 | INFO | SOURCE: ai_basics.pdf p.1
+2026-11-28 09:54:05,579 | INFO | SOURCE: ai_basics.pdf p.1
+2026-11-28 09:55:58,600 | INFO | USER: data entry job?
+2026-11-28 09:56:02,009 | INFO | ANSWER: I don't know based on the provided documents.
+2026-11-28 09:56:02,011 | INFO | SOURCE: ai_basics.pdf p.1
+2026-11-28 09:56:02,011 | INFO | SOURCE: ai_basics.pdf p.1
+2026-11-28 09:56:02,011 | INFO | SOURCE: ai_basics.pdf p.1
+2026-11-28 09:56:02,011 | INFO | SOURCE: ai_basics.pdf p.2
+2026-11-28 09:59:19,408 | INFO | USER: exit
